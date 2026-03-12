@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "811812029556",
+    "project_id": "voting-system-96262",
+    "storage_bucket": "voting-system-96262.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:811812029556:android:2f4b084edde58541f4fd21",
+        "android_client_info": {
+          "package_name": "com.votingsystem.voting_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBq3A2Y8YwuWa_N3_eOEqfCssM36AwdvMw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
